@@ -1,0 +1,10 @@
+= Coding Guidelines = 
+
+This page lists conventions used in the source codes of the OpenHAM project.
+
+... testing out syntax highlighting...
+```cpp
+// A simple string declaration
+std::string s = "Python syntax highlighting";
+s.replace("s","S");
+```
