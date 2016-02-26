@@ -1,8 +1,11 @@
 = OpenHAM Wiki = 
 
 == Introduction ==
-OpenHAM is a project repository on GitHub (mainly for testing out workflow of/with GitHub repositories)
+OpenHAM is an open-source Heat, Air and Moisture transport model. It is a test development to try out and demonstrate various solution methods for solving the coupled balance equations.
 
+OpenHAM is distributed under an open source license that prohibits commercial application, and is thus limited to research and educational purposes.
+
+The code base is based on the PhD thesis of Andreas Nicolai.
 
 == Conventions == 
 
