@@ -5,6 +5,10 @@ This page lists conventions used in the source codes of the OpenHAM project.
 ... testing out syntax highlighting...
 ```cpp
 // A simple string declaration
-std::string s = "Python syntax highlighting";
+std::string s = "C++ syntax highlighting";
 s.replace("s","S");
+
+void function(const std::string & s, double d, int & intPtr) {
+    std::cout << s << d << *intPtr << std::endl;
+} 
 ```
