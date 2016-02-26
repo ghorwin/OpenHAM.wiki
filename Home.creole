@@ -1,11 +1,13 @@
 = OpenHAM Wiki = 
 
-This Wiki uses the Creole wiki syntax.
-
 == Introduction ==
-OpenHAM is a project repostory on GitHub (mainly for testing out workflow of/with GitHub repositories)
+OpenHAM is a project repository on GitHub (mainly for testing out workflow of/with GitHub repositories)
 
 
 == Conventions == 
 
 * [[Coding-Guidelines|CodingGuidelines]]
+
+
+== Editing notes ==
+This Wiki uses the Creole wiki syntax.
