@@ -19,19 +19,19 @@ Suggested is the use of Qt Creator as development environment, with gcc compiler
 
 Building the solver is automated via command line scripts:
 
-`
+```
 # on Linux/Mac
 cd build/cmake
 # build with 4 CPUs in release mode
 ./build.sh 4 release
-`
+```
 
-`
+```
 # on Windows
 cd build/cmake
 # build with 4 CPUs in release mode
 build.bat 4 release
-`
+```
 
 -----
 Editing: This Wiki uses the MarkDown wiki syntax.
