@@ -24,7 +24,7 @@ On Windows:
 
 ```batch
     cd build/cmake
-    # build with 4 CPUs in release mode
+    :: build with 4 CPUs in release mode
     build.bat 4 release
 ```
 
