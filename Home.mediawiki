@@ -1,6 +1,7 @@
 # OpenHAM Wiki
 
 ## Introduction
+
 OpenHAM is an open-source Heat, Air and Moisture transport model, initially written by *Andreas Nicolai (andreas.nicolai -at- tu-dresden.de)*. It is meant as an **open source reference implementation** of the governing equations that are standardized, for example, in the HAMSTAD modeling document and the EN 15026 standard. It uses 1D geometries and includes an *automated grid generation* algorithm.
 
 Also, it is a testing development to try out and demonstrate various solution methods for efficiently solving the coupled balance equations. 
@@ -16,79 +17,5 @@ The code base is based on my PhD thesis (see reference below) and uses the stand
 - (in preparation) Nicolai A., _An open-source hygrothermal transport solver reference implementation according to EN 15026_
 
 
-
-## OpenHAM Releases ##
-
-OpenHAM is a console application and does not require an installer. Simply extract the archives
-into some subdirectory and run the solver.
-
-You may want to use the `--help` command line argument to see available options:
-
-`> OpenHAMSolver --help`
-
-
-Please post bugs/feature requests via the ticket system.
-
-### Linux Release Notes ###
-
-The Linux binary was compiled on Ubuntu 16.04.3 LTS and requires the usual C/C++/GCC libraries.
-On different Linux distros, simply recompile the solver - it does not have any dependencies
-beside the usual *built-essentials* package.
-
-## Modeling and Data Structures ##
-* physical model conforms to that of DELPHIN, or HAMSTAD modeling document, or EN 15026 (2017) (for details, see publication)
-    + [Material model](Material-model) and supported functions/built-in functions
-* input data files follow format conventions of the DELPHIN software: d6p-files for projects/constructions, m6-files for materials, This allows exchange of data files between OpenHAM and DELPHIN and allows reusing some implementation functionality. Details for input file formats are listed in:
-    + [Material data file format](Material-data-files)
-    + [OpenHAM project file format](OpenHAM-project-files) (actually a subset of DELPHIN 6 input files)
-* output files are written in DataIO standard, which allows use of the free PostProcessing software from IBK (see [[Bauklimatik Dresden](http://bauklimatik-dresden.de)]. A converter utility to extract data from DataIO containers and/or convert to other formats (CSV, TecPlot) is available.
-    + see [Output handling](Outputs)
-
-### Material Functions ###
-* either use functions from m6 material file (only a subset of all options is supported)
-* use built-in functions from Material class, in this case the material reference in the project file must have the name: `built-in:<nr>`
-
-Example:
-
-```xml
-<!--List of all materials used in this construction-->
-<Materials>
-	<MaterialReference name="My material">built-in:2</MaterialReference>
-</Materials>
-```
-
-This will make the solver use the built-in material data set with index 2 (see Material class).
-
-*OpenHAM* supports a subset of the material functions used in DELPHIN when providing material data files. Each file must include the following functions:
-
-* moisture retention function thetal(pc) as spline
-* liquid conductivity as spline
-* vapour permeability as spline
-
-Moisture-tight materials have to be flagged as such by VAPOR_TIGHT or WATER_TIGHT flags (see [Material data file format](Material data files)).
-
-## Numerical Algorithm
-
-* Automatic grid generation (equidistant or variable)
-* Implicit Euler Time Integration
-* Newton-Rapshon solution for non-linear equation systems
-    + different options for modified Newton-Raphson: strict, once-per-step, threshhold-based
-* Banded matrix for solving linear equation systems
-* Different options for selecting the solution variable
-* Time step adaptation based on convergence properties and local error control
-
-Details see publications.
-
-## Development ##
-
-Suggested is the use of Qt Creator as development environment, with gcc compiler on Linux/Mac and gcc/VC on Windows. For details see wiki-page [Development](development).
-
-
-
------
-Editing: The wiki uses [Markdown](/p/openham/wiki/markdown_syntax/) syntax.
-
-[[members limit=20]]
-[[download_button]]
 
 
