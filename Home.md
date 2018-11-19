@@ -31,8 +31,7 @@ Please post bugs/feature requests via the ticket system.
 
 ### Linux Release Notes ###
 
-The Linux binary was compiled on Ubuntu 16.04.3 LTS and requires the usual C/C++/GCC libraries.
-On different Linux distros, simply recompile the solver - it does not have any dependencies
+The Linux binaries are compiled on a fairly recent Ubuntu installation, typically either 16.04 LTS or Ubuntu 18.04 LTS. Running the executable requires the usual C/C++/GCC libraries (see release notes for details). On different Linux distros, simply recompile the solver - it does not have any dependencies
 beside the usual *built-essentials* package.
 
 ## Modeling and Data Structures ##
