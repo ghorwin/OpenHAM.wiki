@@ -39,8 +39,8 @@ beside the usual *built-essentials* package.
 * physical model conforms to that of DELPHIN, or HAMSTAD modeling document, or EN 15026 (2017) (for details, see publication)
     + [Material model](Material-model) and supported functions/built-in functions
 * input data files follow format conventions of the DELPHIN software: d6p-files for projects/constructions, m6-files for materials, This allows exchange of data files between OpenHAM and DELPHIN and allows reusing some implementation functionality. Details for input file formats are listed in:
-    + [Material data file format](Material data files)
-    + [OpenHAM project file format](OpenHAM project files) (actually a subset of DELPHIN 6 input files)
+    + [Material data file format](Material-data-files)
+    + [OpenHAM project file format](OpenHAM-project-files) (actually a subset of DELPHIN 6 input files)
 * output files are written in DataIO standard, which allows use of the free PostProcessing software from IBK (see [[Bauklimatik Dresden](http://bauklimatik-dresden.de)]. A converter utility to extract data from DataIO containers and/or convert to other formats (CSV, TecPlot) is available.
     + see [Output handling](Outputs)
 
@@ -50,11 +50,12 @@ beside the usual *built-essentials* package.
 
 Example:
 
-    :::xml
-	<!--List of all materials used in this construction-->
-	<Materials>
-		<MaterialReference name="My material">built-in:2</MaterialReference>
-	</Materials>
+```xml
+<!--List of all materials used in this construction-->
+<Materials>
+	<MaterialReference name="My material">built-in:2</MaterialReference>
+</Materials>
+```
 
 This will make the solver use the built-in material data set with index 2 (see Material class).
 
@@ -66,7 +67,7 @@ This will make the solver use the built-in material data set with index 2 (see M
 
 Moisture-tight materials have to be flagged as such by VAPOR_TIGHT or WATER_TIGHT flags (see [Material data file format](Material data files)).
 
-## Numerical Algorithm ##
+## Numerical Algorithm
 
 * Automatic grid generation (equidistant or variable)
 * Implicit Euler Time Integration
@@ -76,49 +77,10 @@ Moisture-tight materials have to be flagged as such by VAPOR_TIGHT or WATER_TIGH
 * Different options for selecting the solution variable
 * Time step adaptation based on convergence properties and local error control
 
-Details see publication (once done).
+Details see publications.
 
 ## Developing ##
-Suggested is the use of Qt Creator as development environment, with gcc compiler on Linux/Mac and gcc/VC on Windows.
-
-* [Qt Creator Editor Settings](Qt Creator Editor Settings)
-* [Coding-Guidelines](Coding-Guidelines)
-
-### Building via command line ###
-
-Building the solver is automated via command line scripts:
-
-On Linux/Mac:
-
-    :::bash
-    cd build/cmake
-    # build with 4 CPUs in release mode
-    ./build.sh 4 release
-
-
-On Windows:
-
-    :::batch
-    cd build/cmake
-    # build with 4 CPUs in release mode
-    build.bat 4 release
-
-### Deployment ###
-
-OpenHAM is just a single command line executable, statically built against dependend libraries. All you need to do is copy the executable.
-
-On Windows you may need to copy the following DLLs alongside the executable, unless already installed on the target machine (via VC redistributable or similar).
-
-**When building with VC 2015**:
-
-* `msvcp140.dll`
-* `vcruntime140.dll`
-
-**When building with GCC**:
-
-* `libgcc_s_dw2-1.dll`
-* `libstdc++-6.dll`
-* `libwinpthread-1.dll`
+Suggested is the use of Qt Creator as development environment, with gcc compiler on Linux/Mac and gcc/VC on Windows. For details see wiki-page [Development](development).
 
 ## Publications/References ##
 
