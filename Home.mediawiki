@@ -13,6 +13,8 @@ The code base is based on my PhD thesis (see reference below) and uses the stand
 - Nicolai A., _Modeling and Numerical Simulation of Salt Transport and Phase Transitions in Unsaturated Porous Building Materials_, PhD Thesis, Syracuse University, 2007
 - Vogelsang S., Fechner H. & Nicolai A., _Delphin 6 Material File Specification_, Technical Report, Technische Universität Dresden, http://nbn-resolving.de/urn:nbn:de:bsz:14-qucosa-126274, 2013
 - Vogelsang S. & Nicolai A., _Delphin 6 Output File Specification_, Technical Report, Technische Universität Dresden, http://nbn-resolving.de/urn:nbn:de:bsz:14-qucosa-70337, 2011
+- (in preparation) Nicolai A., _An open-source hygrothermal transport solver reference implementation according to EN 15026_
+
 
 
 ## OpenHAM Releases ##
@@ -32,8 +34,6 @@ Please post bugs/feature requests via the ticket system.
 The Linux binary was compiled on Ubuntu 16.04.3 LTS and requires the usual C/C++/GCC libraries.
 On different Linux distros, simply recompile the solver - it does not have any dependencies
 beside the usual *built-essentials* package.
-
-
 
 ## Modeling and Data Structures ##
 * physical model conforms to that of DELPHIN, or HAMSTAD modeling document, or EN 15026 (2017) (for details, see publication)
@@ -79,17 +79,10 @@ Moisture-tight materials have to be flagged as such by VAPOR_TIGHT or WATER_TIGH
 
 Details see publications.
 
-## Developing ##
+## Development ##
+
 Suggested is the use of Qt Creator as development environment, with gcc compiler on Linux/Mac and gcc/VC on Windows. For details see wiki-page [Development](development).
 
-## Publications/References ##
-
-Vogelsang S. and Nicolai A.; *Delphin 6 Output File Specification*; http://nbn-resolving.de/urn:nbn:de:bsz:14-qucosa-201373; 2016
-
-Vogelsang S., Fechner H. and Nicolai A.; *Delphin 6 Material File Specification*; http://nbn-resolving.de/urn:nbn:de:bsz:14-qucosa-126274; 2013
-
-(in preparation)
-Nicolai A.; *An open-source hygrothermal transport solver reference implementation according to EN 15026*
 
 
 -----
