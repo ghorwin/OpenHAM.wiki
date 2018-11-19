@@ -22,8 +22,7 @@ into some subdirectory and run the solver.
 
 You may want to use the `--help` command line argument to see available options:
 
-
-`OpenHAMSolver --help`
+`> OpenHAMSolver --help`
 
 
 Please post bugs/feature requests via the ticket system.
@@ -38,7 +37,7 @@ beside the usual *built-essentials* package.
 
 ## Modeling and Data Structures ##
 * physical model conforms to that of DELPHIN, or HAMSTAD modeling document, or EN 15026 (2017) (for details, see publication)
-    + [Material model](Material model) and supported functions/built-in functions
+    + [Material model](Material-model) and supported functions/built-in functions
 * input data files follow format conventions of the DELPHIN software: d6p-files for projects/constructions, m6-files for materials, This allows exchange of data files between OpenHAM and DELPHIN and allows reusing some implementation functionality. Details for input file formats are listed in:
     + [Material data file format](Material data files)
     + [OpenHAM project file format](OpenHAM project files) (actually a subset of DELPHIN 6 input files)
