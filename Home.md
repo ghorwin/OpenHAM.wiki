@@ -43,29 +43,6 @@ beside the usual *built-essentials* package.
 * output files are written in DataIO standard, which allows use of the free PostProcessing software from IBK (see [[Bauklimatik Dresden](http://bauklimatik-dresden.de)]. A converter utility to extract data from DataIO containers and/or convert to other formats (CSV, TecPlot) is available.
     + see [Output handling](Outputs)
 
-### Material Functions ###
-* either use functions from m6 material file (only a subset of all options is supported)
-* use built-in functions from Material class, in this case the material reference in the project file must have the name: `built-in:<nr>`
-
-Example:
-
-```xml
-<!--List of all materials used in this construction-->
-<Materials>
-	<MaterialReference name="My material">built-in:2</MaterialReference>
-</Materials>
-```
-
-This will make the solver use the built-in material data set with index 2 (see Material class).
-
-*OpenHAM* supports a subset of the material functions used in DELPHIN when providing material data files. Each file must include the following functions:
-
-* moisture retention function thetal(pc) as spline
-* liquid conductivity as spline
-* vapour permeability as spline
-
-Moisture-tight materials have to be flagged as such by VAPOR_TIGHT or WATER_TIGHT flags (see [Material data file format](Material-data-files)).
-
 ## Numerical Algorithm
 
 * Automatic grid generation (equidistant or variable)
