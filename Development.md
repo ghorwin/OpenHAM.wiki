@@ -4,7 +4,7 @@
 
 See the following documents for guidelines/settings to use:
 
-* [Qt Creator Editor Settings](Qt-Creator-Editor-Settings)
+* [Qt Creator Editor Settings](#Qt-Creator-Editor-Settings)
 * [Coding-Guidelines](Coding-Guidelines)
 
 
