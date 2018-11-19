@@ -17,4 +17,4 @@ Functions:
 - Kv(Ol)
 - Kl(Ol)
 
-See also [Material modeling](material-modeling)
+See also [Material modeling](material-model)
