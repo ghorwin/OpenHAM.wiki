@@ -23,7 +23,7 @@ Time [d]<tab>T_left [C]<tab>RH_left [%]
 `<tab>` is the tab character.
 The following lines contain output values for each output time point, the values are written in english locale and separated by tab characters.
 
-This file can be directly copyied into Excel/LibreOffice etc. and also directly used in PostProc 2.
+This file can be directly copyied into Excel/LibreOffice etc. and also directly used in the free post-processing software [PostProc 2](http://www.bauklimatik-dresden.de/postproc).
 
 ### Profiles
 
