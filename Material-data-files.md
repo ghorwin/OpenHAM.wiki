@@ -14,7 +14,7 @@ Parameters:
 Functions:
 
 - Ol(pC)
-- Kv(Ol)
-- Kl(Ol)
+- lgKl(Ol)
+- lgKv(Ol) or parameter MEW
 
-See also [Material modeling](material-model)
+See also description of the [material model](material-model).
