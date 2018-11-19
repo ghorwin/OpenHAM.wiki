@@ -35,4 +35,4 @@ For profiles, the DATAIO file format is used.
 * vapor pressure profile `pv_profile.d6o`
 
 ## Post-Processing
-Output files can be analysed with the IBK PostProc 2 software or by using the python scripts in `scripts` directory.
+Output files can be analysed with the IBK [PostProc 2](http://www.bauklimatik-dresden.de/postproc) software or by using the python scripts in `scripts` directory.
