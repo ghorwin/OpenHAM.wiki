@@ -8,7 +8,7 @@ Also, it is a testing development to try out and demonstrate various solution me
 
 OpenHAM is distributed under an open source license, so that the engine can be freely used and HAM solvers do not need to be black-boxes anylonger. Also, future master/PhD students won't have to spent too much time by redoing the same mistakes as many others before (such as myself) and wasting precious research time by writing and debugging basic solver code.
 
-The code base is based on my PhD thesis (see reference below) and uses the standardized and documented data and output file formats of the commercial [[DELPHIN simulation software](http://bauklimatik-dresden.de)].
+The code base is based on my PhD thesis (see reference below) and uses the standardized and documented data and output file formats of the (much more capable and advanced) [[DELPHIN simulation software](http://bauklimatik-dresden.de)].
 
 ### Publications/References
 - Nicolai A., _Modeling and Numerical Simulation of Salt Transport and Phase Transitions in Unsaturated Porous Building Materials_, PhD Thesis, Syracuse University, 2007
