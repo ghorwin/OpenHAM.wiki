@@ -2,7 +2,7 @@
 
 ## Writing Code
 
-I highly recommend to use the Qt Creator IDE for developing the code. It is much faster than Visual Studio, runs cross platform (you do not have to change IDE when switching platforms), has much better code navigation ("find uses", "go to definition") and a much more robust code analysis than VC. Also, it is free for open-source development.
+I highly recommend to use the [Qt Creator IDE](https://www.qt.io/qt-features-libraries-apis-tools-and-ide/#ide) for developing the code. It is much faster than Visual Studio, runs cross platform (you do not have to change IDE when switching platforms), has much better code navigation ("find uses", "go to definition") and a much more robust code analysis than VC. Also, it is free for open-source development.
 
 In order to create code that matches the coding-guidelines, please setup Qt Creator as described in [Qt Creator Editor Settings](#qtcreator-configuration).
 
