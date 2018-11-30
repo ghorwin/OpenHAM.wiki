@@ -14,7 +14,7 @@ See the following documents for guidelines/settings to use:
 
 This is a cross-platform project, so line-ending settings should be set correctly: on Windows checkout CRLF, but commit unix-style LF. You can set this via the command line:
 
-    > git config --global core.autocrlf true
+    git config --global core.autocrlf true
 
 Or when using SmartGit edit repository/user git config and specify:
 
@@ -30,17 +30,17 @@ Building the solver is automated via command line scripts:
 On Linux/Mac:
 
 ```bash
-    cd build/cmake
-    # build with 4 CPUs in release mode
-    ./build.sh 4 release
+cd build/cmake
+# build with 4 CPUs in release mode
+./build.sh 4 release
 ```
 
 On Windows:
 
 ```batch
-    cd build/cmake
-    :: build with 4 CPUs in release mode
-    build.bat 4 release
+cd build/cmake
+:: build with 4 CPUs in release mode
+build.bat 4 release
 ```
 
 ## Deployment
