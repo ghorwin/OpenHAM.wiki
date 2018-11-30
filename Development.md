@@ -14,19 +14,14 @@ See the following documents for guidelines/settings to use:
 
 This is a cross-platform project, so line-ending settings should be set correctly: on Windows checkout CRLF, but commit unix-style LF. You can set this via the command line:
 
-```bash
     > git config --global core.autocrlf true
-```
 
 Or when using SmartGit edit repository/user git config and specify:
 
-```
-[pull]
-	rebase = true
-[core]
-	autocrlf = true
-```
-
+    [pull]
+        rebase = true
+    [core]
+        autocrlf = true
 
 ## Building via command line
 
