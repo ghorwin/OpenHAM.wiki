@@ -44,7 +44,7 @@ beside the usual *built-essentials* package.
 
 ## Numerical Algorithm
 
-* Automatic grid generation (equidistant or variable)
+* Automatic grid generation (equidistant or variable), see [Grid Generation Algorithms](Grid-Generation-Algorithms)
 * Implicit Euler Time Integration
 * Newton-Rapshon solution for non-linear equation systems
     + different options for modified Newton-Raphson: strict, once-per-step, threshhold-based
