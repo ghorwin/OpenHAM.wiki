@@ -31,7 +31,7 @@ The algorithm is using a [double-sided, asymmetrical tanh distribution](https://
 
 To avoid excessive jumps in cell widths at a boundary between a normal and very thin material layer, the grid will be clustered more towards the thin material layer, so that the ratio between neighboring elements never becomes huge (and gives rise to numerical approximation errors). As a result, the distribution of grid cells may become asymmetric in the normal material layer.
 
-** Example **:
+**Example**:
 
 ![Example for variable grid with assymmetric adjustment](example_var_grid.png)
 
