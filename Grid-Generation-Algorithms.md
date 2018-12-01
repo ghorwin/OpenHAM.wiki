@@ -31,3 +31,12 @@ The algorithm is using a [double-sided, asymmetrical tanh distribution](https://
 
 To avoid excessive jumps in cell widths at a boundary between a normal and very thin material layer, the grid will be clustered more towards the thin material layer, so that the ratio between neighboring elements never becomes huge (and gives rise to numerical approximation errors). As a result, the distribution of grid cells may become asymmetric in the normal material layer.
 
+** Example **:
+
+![Example for variable grid with assymmetric adjustment](example_var_grid.png)
+
+Picture shows grid cell widths (approx. first derivatives of stretching function).
+
+Grid was generated with _min-dx=0.002 m_ and _max-stretch=2_. The second layer is only 0.003 mm thick, and hence is discretized in 3 cells with 0.001 m width, each.
+
+The grids in material layer 1 and 3 are generated slightly asymmetrically. At the left side of layer 1 the desired min element width of 0.002 m (red line) is used, similar to the right-most element in the layer 3. Close to the second layer the stretch function generates element widths closer to 0.001 m, to avoid a steap jump in grid cell widths at this material boundary.
