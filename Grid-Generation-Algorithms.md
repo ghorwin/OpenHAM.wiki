@@ -27,5 +27,7 @@ Hence, unless all the layer widths can be divided by the given _dx_ without rema
 
 Pass the command line argument `--disc=var:<min-dx>:<max-stretch>` to specify this, where _min-dx_ is the minimum element width at either side of the material layer and _max-stretch_ is the maximum permissible stretch factor at the boundary elements.
 
-The algorithm is using a double-sided, assymetrical tanh distribution with iteratively determined stretch factor and grid cell count. Because of the shape of the distribution function, the minimum cell widths will usually be close (about +- 5%) to the desired _min-dx_ value. Also, the actual stretch factor will be at maximum as large as the desired stretch factor.
+The algorithm is using a double-sided, asymmetrical tanh distribution with iteratively determined stretch factor and grid cell count. Because of the shape of the distribution function, the minimum cell widths will usually be close (about +- 5%) to the desired _min-dx_ value. Also, the actual stretch factor will be at maximum as large as the desired stretch factor.
+
+To avoid excessive jumps in cell widths at a boundary between a normal and very thin material layer, the grid will be clustered more towards the thin material layer, so that the ratio between neighboring elements never becomes huge (and gives rise to numerical approximation errors). As a result, the distribution of grid cells may become asymmetric in the normal material layer.
 
