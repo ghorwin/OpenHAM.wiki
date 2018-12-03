@@ -62,8 +62,4 @@ Suggested is the use of Qt Creator as development environment, with gcc compiler
 -----
 Editing: The wiki uses [Markdown](/p/openham/wiki/markdown_syntax/) syntax.
 
-[[members limit=20]]
-[[download_button]]
-
-
 
