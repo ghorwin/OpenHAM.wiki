@@ -111,11 +111,11 @@ Generally, a clean and concise coding style should be used, for example, place y
 
 ### Common Rules
 
- * Indentation is done with tabs, editors set to 4 spaces per tab, see also [Qt Creator Editor Settings](Qt Creator Editor Settings)
+ * Indentation is done with tabs, editors set to 4 spaces per tab, set your IDE/Editor accordingly.
  * Doxygen comments are to be used, in the format `{{{/*! */}}}`
  * Doxygen Documentation should be placed exclusively in header files for all functions and variables, in implementation files only standard C/C++ comments should be used
  * Examples should be provided with typical operations (using code/endcode tags).
- * Header files get the .h extension 
+ * Header files get the .h extension, Implementation files get .cpp (or .c for plain c-code). 
  * Source code files (headers and cpp files) are prefixed, for example `IBK_`, with the following naming conventions:
 
 ```
