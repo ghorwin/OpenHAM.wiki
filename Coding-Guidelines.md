@@ -17,7 +17,7 @@ Library code should be placed in namespaces. Also, all files should be prefixed 
 ## General Conventions
 Generally, a clean and concise coding style should be used, for example, place your opening and closing braces like in the following example:
 
-    :::cpp
+```cpp
     // Short function declarations may have the opening brace in the same line 
     void someFunction(int t) {
         // indent with one tab character
@@ -107,7 +107,7 @@ Generally, a clean and concise coding style should be used, for example, place y
 
         } // for (k=0; k<10; ++k)
     }
-
+```
 
 ### Common Rules
 
@@ -118,9 +118,11 @@ Generally, a clean and concise coding style should be used, for example, place y
  * Header files get the .h extension 
  * Source code files (headers and cpp files) are prefixed, for example `IBK_`, with the following naming conventions:
 
+```
         ClassName
         IBK_ClassName.h
         IBK_ClassName.cpp
+```
 
  *  Include guards for header files are written *exactly* as the header file name, but with the `.h` substituted with an `H`
 
@@ -131,30 +133,32 @@ Generally, a clean and concise coding style should be used, for example, place y
 
 Example:
 
-    :::cpp
+```cpp
     namespace IBK {
         // code
     } // namespace IBK
-
+```
 
  * Member variables are prefixed with `m_` to distinguish them from local variables/function arguments.
 
 Example:
 
-    :::cpp
+```cpp
     // m_ style
     m_myMemberVariable;
+```
 
  * Typenames should be camel-cased by default, this holds for: enums, structs, template typenames
  * global function use `_` notation to distinguish them from member or local functions
 
 Example:
 
-    :::cpp
+```cpp
     // names of global functions are composed of lower case words connected with underscores
     std::string format_time_difference(double delta_t);
     // descriptive names are to be used
     void break_string(const std::string& msg, std::vector<std::string>& lines, int line_width);
+```
 
  * in the naming convention for classes we distinguish between template and normal classes:
 
@@ -162,7 +166,7 @@ Example:
 
 Regular classes are given Camel-cased-names. Apart from that, the rules for template classes apply as well. Consider the following code example as guide for valid naming conventions.
 
-    :::cpp
+```cpp
     /*! Every class should be documented, at least briefly.
         It is useful to include some code examples using doxygen source code
         snippets on how to use the function. This allows users to copy source code snippeds from
@@ -223,14 +227,14 @@ Regular classes are given Camel-cased-names. Apart from that, the rules for temp
         */
         bool m_valid;
     };
-
+```
 
 ### Namespace Prefixes ###
 The `using namespace xxx` statement **must not be used** in header files at all.
 In general, namespace prefixes should be included in the code to identify the origin of a symbol/function. The key motivation for this is to help readers of the code to find out which library a functio/class belongs too. Even if it looks a bit verbose, as in the following example, still include the namespace.
 
-    :::cpp
+```cpp
     std::cout << std::fixed << std::setprecision(4) << std::setwidth(10) << std::right << value << std::endl;
-
+```
 
 
