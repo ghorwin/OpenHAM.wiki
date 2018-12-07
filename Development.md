@@ -12,7 +12,10 @@ See the following documents for guidelines/settings to use:
 
 ## Git config
 
-This is a cross-platform project, so line-ending settings should be set correctly: on Windows checkout CRLF, but commit unix-style LF. You can set this via the command line:
+This is a cross-platform project, so line-ending settings should be set correctly: on Windows checkout CRLF, but commit unix-style LF. 
+
+### When working on Windows 
+You can set this via the command line:
 
     git config --global core.autocrlf true
 
@@ -22,6 +25,10 @@ Or when using SmartGit edit repository/user git config and specify:
         rebase = true
     [core]
         autocrlf = true
+
+### When working on Linux/Mac
+
+    git config --global core.autocrlf input
 
 ## Building via command line
 
